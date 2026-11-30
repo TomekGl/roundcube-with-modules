@@ -1,4 +1,4 @@
-FROM roundcube/roundcubemail:1.7.5-apache
+FROM roundcube/roundcubemail:1.7.6-apache
 
 RUN set -ex; \
     apt-get update; \
